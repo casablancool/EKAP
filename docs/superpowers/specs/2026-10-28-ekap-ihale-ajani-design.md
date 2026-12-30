@@ -6,8 +6,6 @@
 
 ## 1. Goal
 
-Turn the EKAP idea into a **paid subscription service** for Turkish firms that bid on public tenders.
-
 Every weekday the system:
 1. collects newly published tenders from EKAP,
 2. extracts each tender's requirements **once**,
@@ -15,10 +13,8 @@ Every weekday the system:
 4. emails each firm a short digest: which tenders they can bid on, which they could bid on if they fix something, and why.
 
 **Business context (affects priorities):**
-- Run by one person (the admin) about 15 hours a week, alongside a job search.
 - It must keep running unattended: no daily manual work except onboarding new customers and answering emails.
 - First customers come from direct sales and content, so the first 5–10 customers are onboarded **manually by the admin**. No self-service sign-up yet.
-- Success at 3 months: 5 pilot firms receiving digests, at least 1 paying, LLM cost per firm per month known and low.
 
 ---
 
