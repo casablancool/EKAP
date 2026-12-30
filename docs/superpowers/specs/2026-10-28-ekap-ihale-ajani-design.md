@@ -14,7 +14,6 @@ Every weekday the system:
 
 **Business context (affects priorities):**
 - It must keep running unattended: no daily manual work except onboarding new customers and answering emails.
-- First customers come from direct sales and content, so the first 5–10 customers are onboarded **manually by the admin**. No self-service sign-up yet.
 
 ---
 
